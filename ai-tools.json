@@ -249,6 +249,16 @@
           "url": "https://notebooklm.google.com"
         }
       ]
+    },
+    {
+      "name": "자체 도구",
+      "tools": [
+        {
+          "name": "하네스 오배선 검사기",
+          "logo": "🔌",
+          "url": "harness-checker/index.html"
+        }
+      ]
     }
   ],
   "contact": {
